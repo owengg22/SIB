@@ -1,0 +1,9 @@
+# Delphi build artifacts and temp files
+__history/
+__recovery/
+*.exe
+*.dcu
+*.identcache
+*.stat
+*.local
+*.~*
